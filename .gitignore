@@ -1,0 +1,10 @@
+/morarix
+/morarix.exe
+/.bin/
+
+morarix.connections.json
+.env.morarix
+.morarix/
+
+.claude/*
+!.claude/skills/
